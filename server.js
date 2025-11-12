@@ -8,7 +8,8 @@ const mongoose = require('mongoose');
 // Fill in your MySQL credentials here
 const connection = mysql.createConnection({
   host: 'localhost',
-  user: 'root',            
+  user: 'root',            git add .
+
   password: 'caowodeshabichunguslife2', 
   database: 'company_DB'     
 });
